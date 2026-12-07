@@ -25,3 +25,13 @@ uv sync --all-packages
 
 O `uv sync` baixa o Python 3.13 (se precisar), cria o ambiente virtual em `.venv/`
 e instala as dependências de todos os serviços, exatamente nas versões do `uv.lock`.
+
+## Qualidade do código
+
+O [Ruff](https://docs.astral.sh/ruff/) verifica e formata o código dos três serviços.
+As regras ficam no `pyproject.toml` da raiz.
+
+```bash
+uv run ruff check     # aponta erros e maus hábitos
+uv run ruff format    # arruma a aparência do código
+```
