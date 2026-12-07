@@ -3,4 +3,7 @@ name = "orders-api"
 version = "0.1.0"
 description = "API REST da plataforma de pedidos (FastAPI)"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastapi>=0.165.2",
+    "uvicorn>=0.56.0",
+]

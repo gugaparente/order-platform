@@ -11,3 +11,18 @@ members = [
     "services/order-worker",
     "services/notification-worker",
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
+
+# Regras do Ruff, válidas para os três serviços.
+[tool.ruff.lint]
+select = [
+    "E",  # estilo básico do Python (PEP 8)
+    "F",  # prováveis erros: variável que não existe, import sem uso
+    "I",  # ordem dos imports
+    "B",  # armadilhas comuns que viram bugs
+    "UP", # jeitos antigos de escrever que já têm versão mais nova
+]
